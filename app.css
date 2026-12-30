@@ -1,0 +1,13 @@
+/* 앱 주소로 올린 판에만 들어가는 모양: 담아 둔 글꼴, 노치 자리, 설치 안내, 휴대폰을 눕혔을 때 */
+@font-face{font-family:'Jua';src:url(fonts/jua.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Noto Sans KR';src:url(fonts/noto.woff2) format('woff2');font-weight:400 900;font-display:swap}
+html,body{overscroll-behavior:none}
+#app{padding-top:env(safe-area-inset-top,0px)}
+#toast{top:calc(14px + env(safe-area-inset-top,0px))}
+input,textarea,select{font-size:16px}textarea.code{font-size:16px;line-height:1.4}
+.ins{margin:8px 0 6px;padding:0;list-style:none;counter-reset:n}.ins li{counter-increment:n;position:relative;padding:9px 0 9px 42px;border-bottom:2px dashed #dfe5ef;font-size:17px;line-height:1.65}.ins li:last-child{border-bottom:0}
+.ins li::before{content:counter(n);position:absolute;left:0;top:10px;width:28px;height:28px;border-radius:50%;background:var(--blu);color:#fff;font:18px/28px var(--fd);text-align:center}
+.ici{display:inline-block;width:28px;height:28px;vertical-align:middle;margin:0 1px}.ici.big{width:44px;height:44px;border-radius:10px;border:2px solid var(--ink)}
+.insn{margin:8px 0 0;padding:10px 12px;border-radius:14px;background:#fff6d6;font-size:15px;line-height:1.55}
+.rot{display:none}
+@media (min-aspect-ratio:3/2) and (max-height:480px){.rot{display:flex;position:fixed;inset:0;z-index:99;background:#4fb8e8;color:#fff;align-items:center;justify-content:center;gap:16px;font:24px var(--fd);text-align:center;padding:20px}.rot svg{width:64px;height:64px}}
